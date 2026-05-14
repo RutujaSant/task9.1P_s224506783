@@ -52,6 +52,6 @@ public class TaskInboxTest {
     public void testTaskCountForStudent() {
         inbox.addTask(new Task("T001", "s224506783", "Pending"));
         inbox.addTask(new Task("T002", "s224506783", "Complete"));
-        assertEquals(99, inbox.getTaskCount("s224506783"));
+        assertEquals(2, inbox.getTaskCount("s224506783"));
     }
 }
